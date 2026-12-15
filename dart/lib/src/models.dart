@@ -59,17 +59,29 @@ class CoordinatesareseaData {
   num? latitude;
   num? longitude;
   bool? isSea;
+  bool? isLake;
+  bool? isWater;
+  dynamic waterType;
+  dynamic lakeName;
 
   CoordinatesareseaData({
     this.latitude,
     this.longitude,
     this.isSea,
+    this.isLake,
+    this.isWater,
+    this.waterType,
+    this.lakeName,
   });
 
   factory CoordinatesareseaData.fromJson(Map<String, dynamic> json) => CoordinatesareseaData(
       latitude: json['latitude'],
       longitude: json['longitude'],
       isSea: json['isSea'],
+      isLake: json['isLake'],
+      isWater: json['isWater'],
+      waterType: json['waterType'],
+      lakeName: json['lakeName'],
     );
 }
 
