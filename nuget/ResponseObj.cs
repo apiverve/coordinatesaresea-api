@@ -40,6 +40,18 @@ namespace APIVerve.API.CoordinatesAreSea
 
         [JsonProperty("isSea")]
         public bool? IsSea { get; set; }
+
+        [JsonProperty("isLake")]
+        public bool? IsLake { get; set; }
+
+        [JsonProperty("isWater")]
+        public bool? IsWater { get; set; }
+
+        [JsonProperty("waterType")]
+        public object WaterType { get; set; }
+
+        [JsonProperty("lakeName")]
+        public object LakeName { get; set; }
     }
 
     public partial class Premium
