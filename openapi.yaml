@@ -61,6 +61,10 @@ paths:
                   latitude: 37.7749
                   longitude: -122.4194
                   isSea: false
+                  isLake: false
+                  isWater: false
+                  waterType: null
+                  lakeName: null
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
