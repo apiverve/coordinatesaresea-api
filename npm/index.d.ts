@@ -28,6 +28,10 @@ declare module '@apiverve/coordinatesaresea' {
       latitude:  number | null;
       longitude: number | null;
       isSea:     boolean | null;
+      isLake:    boolean | null;
+      isWater:   boolean | null;
+      waterType: null;
+      lakeName:  null;
   }
 
   export default class coordinatesareseaWrapper {

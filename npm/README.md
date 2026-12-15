@@ -124,7 +124,11 @@ async function makeRequest() {
   "data": {
     "latitude": 37.7749,
     "longitude": -122.4194,
-    "isSea": false
+    "isSea": false,
+    "isLake": false,
+    "isWater": false,
+    "waterType": null,
+    "lakeName": null
   }
 }
 ```
